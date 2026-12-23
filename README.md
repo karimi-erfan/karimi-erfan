@@ -16,7 +16,7 @@ I study how organizations evaluate, govern, and capture operational value from g
 
 ### Featured Research & Replication Code
 
-- **[`ecommerce-return-disposition-genai`](https://github.com/GITHUB_USERNAME/ecommerce-return-disposition-genai)**: *MSc Thesis Replication Package (University of Rome "Tor Vergata", 2026, Supervisor: Prof. Corrado Cerruti)*
+- **[`ecommerce-return-disposition-genai`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai)**: *MSc Thesis Replication Package (University of Rome "Tor Vergata", 2026, Supervisor: Prof. Corrado Cerruti)*
   - Benchmarked stateless zero-shot LLM classification against blind two-coder human annotation and a rule-based NLP baseline across `23,486` e-commerce apparel reviews (`360` annotated into `Resellable`, `Minor Damage`, and `Severe Damage`).
   - Zero-shot LLM classification ($\kappa = 0.79$, 95% CI `[0.69, 0.88]`) matched human inter-rater reliability ($\kappa = 0.69$) and outperformed legacy keyword NLP ($\kappa = 0.48$, McNemar $p = 0.018$), recording `0/36` vs. `18/36` missed-damage errors (Fisher's exact $p = 4.38 \times 10^{-7}$; conservative repeat-return cost floor $\ge \$13.25$/item under Optoro benchmarks).
   - Includes the verbatim system prompt, word-boundary baseline + 5 sensitivity specifications, pure-Python & NumPy/SciPy statistical routines (Cohen's $\kappa$, percentile bootstrap, McNemar, Fisher's exact, Clopper–Pearson exact 95% CIs, PDV cost sensitivity), and automated CI verification tests.
