@@ -17,9 +17,10 @@ I study how firms evaluate, govern, and capture operational value from generativ
 ### Featured Replication Package
 
 [![Replication & Statistical Tests](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/actions/workflows/ci.yml/badge.svg)](https://github.com/karimi-erfan/ecommerce-return-disposition-genai/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/karimi-erfan/ecommerce-return-disposition-genai/blob/main/notebooks/01_thesis_replication_walkthrough.ipynb)
 **[`ecommerce-return-disposition-genai`](https://github.com/karimi-erfan/ecommerce-return-disposition-genai)** · *MSc Thesis (Tor Vergata, 2026 · Supervisor: Prof. Corrado Cerruti)*
 
-Benchmarked stateless zero-shot LLM classification against blind two-coder human annotation and a rule-based keyword baseline on 23,486 e-commerce apparel reviews (360 annotated into `Resellable`, `Minor Damage`, and `Severe Damage`).
+Benchmarked stateless zero-shot LLM classification (OpenAI GPT-6 Luna) against blind two-coder human annotation and a rule-based keyword baseline on 23,486 e-commerce apparel reviews (360 annotated into `Resellable`, `Minor Damage`, and `Severe Damage`).
 
 | Metric (N = 340 Main Set) | Zero-Shot GenAI | Human Inter-Coder | Legacy Keyword NLP |
 | :--- | :---: | :---: | :---: |
