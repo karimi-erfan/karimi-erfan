@@ -36,17 +36,18 @@ Benchmarked stateless zero-shot LLM classification (OpenAI GPT-6 Luna) against b
 
 - **MSc in Business Administration (Management)**, *University of Rome "Tor Vergata"*, School of Economics (`2023 – Oct 2026`)
   - Final Grade: **110/110** (Weighted GPA: `28.21/30`; 100% English-taught and defended).
-  - Key Courses: *Business Analytics* (`30L`), *Entrepreneurial Finance* (`30L`), *Economic Choice Modelling* (`30`), *Regulation & Competition Policies* (`30`), *International Marketing* (`30`), *Organisational Dynamics* (`30`), *Marketing Analytics* (`29`), *ERP with SAP S/4HANA* (`Pass`).
+  - Key Courses: *Business Analytics* (`30L`, SAS lab credit), *Entrepreneurial Finance* (`30L`), *Economic Choice Modelling* (`30`), *Regulation & Competition Policies* (`30`), *International Marketing* (`30`), *Organisational Dynamics* (`30`), *Marketing Analytics* (`29`), *ERP with SAP S/4HANA* (`Pass`).
 - **BSc in Business Administration (State-Funded)**, *University of Tehran*, Faculty of Management (`2018 – Aug 2022`)
   - GPA: **17.62/20** (Final 6 semesters: `18.85 – 19.00/20`; Top 3% of 570,103 candidates in the National Entrance Exam).
-  - Key Courses: *MIS* (`20`), *System Analysis & Design* (`20`), *Financial Management 2* (`20`), *Operations Research 2* (`19`), *Statistics & Probability 1* (`19`), *Research Methods* (`19`).
+  - Teaching Assistant (Exercise Sessions, `2020 – 2022`): *Management Information Systems* (`20/20`) and *Operations Research* (`19/20`).
+  - Selected graduate & industry projects are documented at [karimi-erfan.github.io/projects](https://karimi-erfan.github.io/projects/).
 
 ---
 
 ### Methods & Tools
 
-- **Statistical Methods:** Non-parametric testing (McNemar, Fisher's exact, exact paired binomial, Clopper–Pearson CIs), inter-rater reliability (Cohen's κ, percentile bootstrap), cost-sensitive modeling, discrete-choice analysis.
-- **Technical Stack:** Python (empirical pipelines, statistical testing, LLM API evaluation), SAP S/4HANA (coursework), Typst / LaTeX, Git & GitHub Actions.
+- **Statistical Methods:** OLS regression, Logit/Probit, ANOVA, PCA, clustering and forecasting; non-parametric testing (McNemar, Fisher's exact, exact paired binomial, Clopper–Pearson CIs), inter-rater reliability (Cohen's κ, percentile bootstrap), cost-sensitive modeling, discrete-choice analysis.
+- **Technical Stack:** Python (empirical pipelines, web scraping, data cleaning/enrichment, statistical testing, LLM APIs), SAS, STATA & R (applied lab & coursework), SAP S/4HANA (ERPsim) & BPMN process modeling, Typst / LaTeX, Git & GitHub Actions.
 
 ---
 
